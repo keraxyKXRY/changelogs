@@ -1,0 +1,6 @@
+Version Beta
+Added Mediafire Direct Link.
+Collaboration With Borion
+Added Fixed Autoclicker
+
+Gonna fix the rightclick not working in autoclicker
